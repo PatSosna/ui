@@ -1,6 +1,8 @@
-export default defineNitroPlugin(nitroApp => {
-  const rC = useRuntimeConfig()
-  const theme = rC.public.theme
+import { definePlugin } from 'nitro'
+import { useRuntimeConfig } from 'nuxt/server'
+
+export default definePlugin(nitroApp => {
+  const { theme } = useRuntimeConfig().public
 
   // Set theme & lang
   nitroApp.hooks.hook('render:html', html => {

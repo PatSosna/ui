@@ -4,7 +4,7 @@ Nuxt layer with shared visual components, styles, and UI composition utilities.
 
 With sibling checkouts in `libs/UI` and `libs/Utilities`, add `extends: ['./libs/UI']`
 to the host's Nuxt config. Install the dependencies listed in UI's manifest in the
-host alongside Vue. These include the packages needed by Utilities. Run `bunx nuxt prepare`
+host alongside Vue and Vue Router. These include the packages needed by Utilities. Run `bunx nuxt prepare`
 after changing layers.
 
 For static icons outside the included collections, install the corresponding
