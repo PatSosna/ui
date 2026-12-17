@@ -1,7 +1,6 @@
 import { defaultIconProps, getIconData } from '@iconify/utils'
 import { generateItemCSSRules } from '@iconify/utils/lib/css/common'
-import { serverFetch } from 'nitro'
-import { defineCachedFunction } from 'nitro/cache'
+import { defineCachedFunction, serverFetch } from '#ui-icon-runtime'
 import { defineHandler, getQuery, useRuntimeConfig } from 'nuxt/server'
 import { createFetch } from 'ofetch'
 import type { IconAsset, RuntimeIcon } from '../../app/types/runtime-icon.type'

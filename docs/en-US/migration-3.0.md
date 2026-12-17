@@ -20,7 +20,7 @@ layer's `docs/date-migration.md`; the link works in a checkout that holds both l
 
 Do these in order. Each step links to its section.
 
-1. Move the app to [Nuxt 5, Nitro 3 and Vue 3.6](#runtime).
+1. Check the [Nuxt and Vue versions](#runtime).
 2. Replace [UnoCSS with Tailwind 4](#unocss-is-replaced-by-tailwind-4): remove UnoCSS, move attributify into
    `class` and the theme into `app/css/tailwind.css`.
 3. Run the two codemods, then fix by hand what they report:
@@ -67,8 +67,8 @@ See the [examples and supported state shapes](../../README.md#form-validation).
 
 ## Runtime
 
-- **Nuxt 5, Nitro 3 and Vue 3.6.** Install `nuxt@5.0.0-alpha.0`, `nitro@3.0.261211-rc` and `vue-router@^5.5.1`
-  in the host app. Keep the Vue runtime, compiler and overrides on the same version (`^3.6.0-rc.17`).
+- **Nuxt 4.7 or 5 and Vue 3.6.** Hosts can stay on Nuxt 4.7 with Nitro 2 or move to Nuxt 5 with Nitro 3.
+  Install `vue-router@^5.5.1` in the host app. Keep the Vue runtime, compiler and overrides on the same version (`^3.6.0-rc.17`).
   UI components compile as VDOM and need no `vue.vapor` setting.
 - **Component refs.** Use what UI components expose: `element`, `focus()`, `blur()` and their scroll methods. Do not
   rely on `$el`, `$props` or the other instance properties: a ref to a Vapor component holds only what it exposes,
